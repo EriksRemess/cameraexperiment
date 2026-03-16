@@ -1,0 +1,13 @@
+[package]
+name = "cameraexperiment"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.10", features = ["v4_12"] }
+adw = { package = "libadwaita", version = "0.8", features = ["v1_4"] }
+gst = { package = "gstreamer", version = "0.24" }
+gst_app = { package = "gstreamer-app", version = "0.24" }
+gst_video = { package = "gstreamer-video", version = "0.24" }
+ort = { version = "2.0.0-rc.12", features = ["cuda"] }
+tract-onnx = "0.23.0-dev.2"

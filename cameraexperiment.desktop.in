@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Camera Experiment
+Comment=Live camera background effects
+Exec=@BINDIR@/cameraexperiment
+Icon=@ICON_PATH@
+StartupWMClass=lv.apps.CameraExperiment
+Terminal=false
+Categories=AudioVideo;Video;Graphics;GTK;
+Keywords=camera;webcam;background;blur;matting;
+StartupNotify=true
